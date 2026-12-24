@@ -49,7 +49,7 @@ enum ConfigManager {
         return NSWorkspace.shared.runningApplications.contains { app in
             if app.isTerminated { return false }
             if app.processIdentifier == ProcessInfo.processInfo.processIdentifier { return false }
-            if app.bundleIdentifier == "com.jiaheng.openai-configurator" { return false }
+            if app.bundleIdentifier == "io.github.woosphinx.workbuddy-openai-configurator" { return false }
             let candidates = [
                 app.localizedName ?? "",
                 app.bundleURL?.lastPathComponent ?? "",
