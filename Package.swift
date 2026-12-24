@@ -2,16 +2,16 @@
 import PackageDescription
 
 let package = Package(
-    name: "JiaHongConfigurator",
+    name: "WorkBuddyConfigurator",
     platforms: [
         .macOS(.v11)
     ],
     products: [
-        .executable(name: "JiaHongConfigurator", targets: ["JiaHongConfigurator"])
+        .executable(name: "WorkBuddyConfigurator", targets: ["WorkBuddyConfigurator"])
     ],
     targets: [
         .executableTarget(
-            name: "JiaHongConfigurator",
+            name: "WorkBuddyConfigurator",
             path: "Sources"
         )
     ]

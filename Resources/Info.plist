@@ -5,15 +5,15 @@
     <key>CFBundleDevelopmentRegion</key>
     <string>zh_CN</string>
     <key>CFBundleExecutable</key>
-    <string>JiaHongConfigurator</string>
+    <string>WorkBuddyConfigurator</string>
     <key>CFBundleIdentifier</key>
-    <string>com.jiaheng.openai-configurator</string>
+    <string>io.github.woosphinx.workbuddy-openai-configurator</string>
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
-    <string>长沙嘉宏Open AI 配置器</string>
+    <string>WorkBuddy Open AI 配置器</string>
     <key>CFBundleDisplayName</key>
-    <string>长沙嘉宏Open AI 配置器</string>
+    <string>WorkBuddy Open AI 配置器</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>

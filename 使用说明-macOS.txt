@@ -1,4 +1,4 @@
-长沙嘉宏Open AI 配置器（macOS 版）· 使用说明
+WorkBuddy Open AI 配置器（macOS 版）· 使用说明
 
 一、适用条件
 1. 仅支持 Apple Silicon（M1 / M2 / M3 / M4 等 M 系列芯片）Mac。
@@ -8,18 +8,18 @@
 5. 本工具为 macOS 原生单文件应用（AppKit），无需安装 .NET、VC++ 或其他运行库，也不需要管理员权限。
 
 二、首次打开说明
-本工具面向内部员工使用，采用本机 ad-hoc 签名，未做 Apple 公证，首次打开可能被系统拦截：
-1. 解压压缩包，把“长沙嘉宏Open AI 配置器.app”拖到“应用程序”或任意文件夹。
-2. 首次打开时，请在 Finder 中右键点击“长沙嘉宏Open AI 配置器.app”，选择“打开”，在弹窗中再点“打开”。
+本工具为个人自用工具，欢迎 fork 后自行修改；采用本机 ad-hoc 签名，未做 Apple 公证，首次打开可能被系统拦截：
+1. 解压压缩包，把“WorkBuddy Open AI 配置器.app”拖到“应用程序”或任意文件夹。
+2. 首次打开时，请在 Finder 中右键点击“WorkBuddy Open AI 配置器.app”，选择“打开”，在弹窗中再点“打开”。
 3. 若仍提示无法打开，可在“系统设置 → 隐私与安全性”中点击“仍要打开”；或在终端执行：
-   xattr -dr com.apple.quarantine "/路径/长沙嘉宏Open AI 配置器.app"
+   xattr -dr com.apple.quarantine "/路径/WorkBuddy Open AI 配置器.app"
 4. 首次成功打开后，之后可以直接双击运行。
 
 三、使用步骤
 1. 保持 WorkBuddy 已登录并处于运行状态。
-2. 双击运行“长沙嘉宏Open AI 配置器.app”。
+2. 双击运行“WorkBuddy Open AI 配置器.app”。
 3. 在首页阅读使用说明，勾选“我已确认：已安装并登录 WorkBuddy，并了解以上说明”，点击“我已知悉，下一步”。
-4. 在输入页填入管理员分配的 sub2api API Key（以 sk- 开头），三个模型共用这一把 Key。
+4. 在输入页填入自己的 sub2api API Key（以 sk- 开头），三个模型共用这一把 Key。
 5. 点击“开始自动配置”，等待出现“配置完成”。
 6. 配置完成后，界面会展示三个档位的用途说明和重要提示。
 7. 打开 WorkBuddy，在聊天输入框的模型下拉列表中选择对应模型即可使用。
@@ -58,4 +58,4 @@
 4. 若在 WorkBuddy 界面中点击“编辑模型”后保存，WorkBuddy 可能把显示名称重置为模型 ID；重新运行本配置器即可恢复。
 5. 若模型列表未立即刷新：请重开 WorkBuddy，或进入“设置 → 模型”查看。
 6. 若提示“未检测到正在运行的 WorkBuddy”：请先打开 WorkBuddy 并登录账号，保持运行后再操作。
-7. 若配置成功后 WorkBuddy 里仍看不到三个档位，可能是 macOS 版 WorkBuddy 的配置目录不在 ~/.workbuddy；请联系管理员确认实际配置路径。
+7. 若配置成功后 WorkBuddy 里仍看不到三个档位，可能是 macOS 版 WorkBuddy 的配置目录不在 ~/.workbuddy；请自行修改 Sources/ConfigManager.swift 中的默认路径后重新构建。
