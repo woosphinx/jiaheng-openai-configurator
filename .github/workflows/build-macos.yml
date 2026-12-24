@@ -1,0 +1,30 @@
+name: Build macOS (Apple Silicon)
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "**"
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show toolchain
+        run: |
+          uname -m
+          swift --version
+          xcode-select -p
+
+      - name: Build .app and zip
+        run: bash build-macos.sh
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: JiaHong-Configurator-macOS-arm64
+          path: dist/*.zip
+          if-no-files-found: error
