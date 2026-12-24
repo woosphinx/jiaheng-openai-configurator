@@ -137,7 +137,7 @@ func makeLabel(
 }
 
 final class AppDelegate: NSObject, NSApplicationDelegate {
-    private let appTitle = "长沙嘉宏Open AI 配置器"
+    private let appTitle = "WorkBuddy Open AI 配置器"
     private let windowWidth: CGFloat = 940
     private let windowHeight: CGFloat = 780
     private let headerHeight: CGFloat = 92
